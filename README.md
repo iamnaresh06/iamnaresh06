@@ -1,16 +1,18 @@
-## Hi there 👋
+# Reddy Naresh
 
-<!--
-**iamnaresh06/iamnaresh06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on Python, Django, REST APIs and AI-powered applications. My experience includes SaaS implementations, deployments and platform operations at Actyv.ai.
 
-Here are some ideas to get you started:
+## Skills
+Backend: Python, Django, Django REST Framework, REST APIs, Celery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Data and cloud: SQL, MySQL, Redis, Pinecone, AWS S3, Docker
+
+AI and foundations: RAG, LangChain, PyTorch, NLP, DSA, Git and GitHub
+
+## Selected projects
+[CareerAI](https://github.com/iamnaresh06/CareerAI) - Django-based resume analyzer and job matching system.
+
+[Enterprise RAG Platform](https://github.com/iamnaresh06/enterprise-rag-platform) - Multi-tenant RAG microservice using Django, DRF, Celery, Pinecone, AWS S3 and LangChain.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/iamnaresh06/) | [Portfolio](https://reddynaresh.netlify.app/)
